@@ -1,0 +1,56 @@
+{
+ "parts": [
+  {
+   "name": "abduction_mount",
+   "qty": 1,
+   "size": [
+    48.0,
+    48.0,
+    64.6
+   ],
+   "grams": 8.6
+  },
+  {
+   "name": "hip_link",
+   "qty": 1,
+   "size": [
+    50.9,
+    45.6,
+    99.6
+   ],
+   "grams": 8.8
+  },
+  {
+   "name": "thigh",
+   "qty": 1,
+   "size": [
+    104.1,
+    64.3,
+    118.2
+   ],
+   "grams": 11.3
+  },
+  {
+   "name": "shin",
+   "qty": 1,
+   "size": [
+    89.0,
+    58.8,
+    106.0
+   ],
+   "grams": 19.3
+  },
+  {
+   "name": "abduction_rear_cap",
+   "qty": 3,
+   "size": [
+    3.0,
+    53.0,
+    21.8
+   ],
+   "grams": 1.9
+  }
+ ],
+ "problems": [],
+ "poses_checked": 9
+}

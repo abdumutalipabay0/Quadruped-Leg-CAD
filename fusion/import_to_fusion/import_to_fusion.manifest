@@ -1,0 +1,1 @@
+{"autodeskProduct": "Fusion360", "type": "script", "author": "", "description": {"": "Import STEP assemblies and save .f3d archives"}, "supportedOS": "windows|mac", "editEnabled": true}
