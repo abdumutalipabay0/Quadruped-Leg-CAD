@@ -52,7 +52,9 @@ Estimated total: about 54 g. Weights assume roughly 45 % solid; your slicer's fi
 
 ## Torque note
 
-MG996R servos suit a light robot (about 1.2 kg total, an estimate) standing with knees only moderately bent. For dynamic gaits use higher-torque serial-bus servos.
+With the MG996R the robot may weigh about 1.2 kg at the 240 mm height of `ik.py`, 1.5 kg at 260 mm and 1.7 kg at 270 mm. Then the knee, the hardest working joint, stays at half of its strength in a trot. `load.py` prints the table.
+
+Count with 1.4 to 1.5 kg: twelve MG996R weigh 660 g, four printed legs 216 g, screws about 60 g, and body, battery, converter and boards 450 to 550 g. So walk at 260 mm or higher. For dynamic gaits use higher-torque serial-bus servos.
 
 ## Skills shown
 
@@ -66,6 +68,7 @@ Legged-robot joint layout, 3D inverse kinematics, structural design under load
 | `build.py`, `common/` | Export script and shared helpers |
 | `fusion/` | Fusion 360 import script |
 | `ik.py` | Inverse kinematics |
+| `load.py` | Servo loads over one step, and how heavy the robot may be |
 | `step/` | `assembly.step` plus one STEP per unique printed part |
 | `stl/` | Print-oriented meshes |
 | `drawings/views.svg` | Front, right, top and isometric views with overall size |

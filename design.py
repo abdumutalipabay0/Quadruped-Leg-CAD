@@ -11,7 +11,7 @@ META = dict(slug="quadruped-leg", title="3-DOF Quadruped Leg Module", poses=8, s
     printing="0.2 mm layers, 5 walls, 40 % infill, PETG recommended. Print links on their side. Supports needed for brackets.",
     assembly=["Centre all servos before assembly.", "Screw the abduction servo into its mount and bolt the mount to your chassis.", "For each joint: screw the servo to its bracket from behind, push the next link onto the spline, slide in the rear cap, screw it down, then fit the M3 pivot screw. Order: hip link, thigh, shin.", "Move each joint by hand through its range and check cables do not snag."],
     skills="Legged-robot joint layout, 3D inverse kinematics, structural design under load",
-    extra="## Torque note\n\nMG996R servos suit a light robot (about 1.2 kg total, an estimate) standing with knees only moderately bent. For dynamic gaits use higher-torque serial-bus servos.\n")
+    extra="## Torque note\n\nWith the MG996R the robot may weigh about 1.2 kg at the 240 mm height of `ik.py`, 1.5 kg at 260 mm and 1.7 kg at 270 mm. Then the knee, the hardest working joint, stays at half of its strength in a trot. `load.py` prints the table.\n\nCount with 1.4 to 1.5 kg: twelve MG996R weigh 660 g, four printed legs 216 g, screws about 60 g, and body, battery, converter and boards 450 to 550 g. So walk at 260 mm or higher. For dynamic gaits use higher-torque serial-bus servos.\n")
 
 FLIP = loc(axis=(1, 0, 0), ang=180)
 ABD = loc(ang=90)          # first joint axis turned to point fore-aft
